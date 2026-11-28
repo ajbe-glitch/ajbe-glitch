@@ -1,0 +1,14 @@
+## Connecting to EC2 using SSH
+
+I copied my SSH private key from Windows into my Ubuntu environment
+and restricted its permissions using chmod 400.
+
+I connected to the Ubuntu EC2 instance using SSH, its public IP
+address and the matching private key. Its security group allowed
+SSH on port 22 from my public IP address.
+
+After connecting, I ran Linux commands on the EC2 instance and
+created and read a test file. I used exit to disconnect.
+
+This helped me distinguish between my local Ubuntu terminal
+and a terminal running on the remote EC2 instance.
